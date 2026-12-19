@@ -20,6 +20,11 @@ __Book Signing__
 
 # Online Posts
 
+## Multicontext verification for agentic AI workflows
+- [Capital One Tech Blog](https://www.capitalone.com/tech/blog)
+- 12/2026
+- https://www.capitalone.com/tech/ai/multicontext-verification-for-agentic-ai-workflows/
+
 ## Optimizing OPA performance: From arrays to objects
 - [Capital One Tech Blog](https://www.capitalone.com/tech/blog)
 - 07/2026
